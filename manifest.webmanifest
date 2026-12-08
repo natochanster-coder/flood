@@ -1,0 +1,25 @@
+{
+ "name": "ติดตามน้ำท่วม · สนน.",
+ "short_name": "ติดตามน้ำท่วม",
+ "description": "รอบจุดน้ำท่วม บันทึกภาคสนาม ข้อสั่งการลงพื้นที่ และระดับน้ำ — สำนักการระบายน้ำ กทม.",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#ffffff",
+ "theme_color": "#00744B",
+ "lang": "th",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml",
+   "purpose": "any"
+  },
+  {
+   "src": "data:image/png;base64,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",
+   "sizes": "192x192",
+   "type": "image/png"
+  }
+ ]
+}
