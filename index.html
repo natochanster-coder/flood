@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<title>ติดตามน้ำท่วม · สนน.</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#00744B">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<style>
+  :root { --g:#00744B; --g2:#e7f3ee; --ink:#1d2b24; --mut:#66756d; --line:#dfe7e2; --bg:#f6f8f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,"Sukhumvit Set","Noto Sans Thai",sans-serif; color:var(--ink); background:var(--bg); font-size:15px; }
+  header { background:var(--g); color:#fff; padding:calc(12px + env(safe-area-inset-top)) 14px 0; position:sticky; top:0; z-index:5; }
+  header h1 { font-size:17px; margin:0 0 8px; font-weight:700; }
+  nav { display:flex; gap:2px; }
+  nav button { flex:1; background:none; border:0; color:#cfe6dc; padding:9px 1px 10px; font-size:13px; border-bottom:3px solid transparent; }
+  nav button.on { color:#fff; border-bottom-color:#fff; font-weight:700; }
+  main { padding:12px; max-width:640px; margin:0 auto; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px; margin-bottom:10px; }
+  .row { display:flex; gap:8px; align-items:center; }
+  .row > * { flex:1; }
+  input, select, textarea { width:100%; font-size:15px; padding:9px 10px; border:1px solid var(--line); border-radius:8px; background:#fff; font-family:inherit; }
+  textarea { min-height:70px; }
+  label { display:block; font-size:13px; color:var(--mut); margin:10px 0 4px; }
+  .btn { background:var(--g); color:#fff; border:0; border-radius:10px; padding:11px 14px; font-size:15px; font-weight:600; width:100%; }
+  .btn.sec { background:var(--g2); color:var(--g); }
+  .btn:disabled { opacity:.5; }
+  h2 { font-size:15px; margin:14px 2px 6px; }
+  .it { padding:9px 0; border-top:1px solid var(--line); }
+  .it:first-child { border-top:0; }
+  .t { font-weight:600; }
+  .s { color:var(--mut); font-size:13px; margin-top:2px; }
+  .dot { display:inline-block; width:11px; height:11px; border-radius:50%; margin-right:6px; vertical-align:-1px; }
+  .c-r{background:#d63b3b}.c-o{background:#f08c1a}.c-g{background:#2fa36b}.c-p{background:#e78fb3}.c-x{background:#a9b2ad}.c-n{background:#333}
+  a { color:var(--g); }
+  .msg { padding:10px 12px; border-radius:10px; margin-bottom:10px; font-size:14px; }
+  .ok { background:#e5f5ec; color:#14653f; } .err { background:#fdeaea; color:#a12626; } .info { background:#eef3f8; color:#2d4a66; }
+  .chips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { border:1px solid var(--line); background:#fff; border-radius:20px; padding:6px 11px; font-size:13px; }
+  .chip.on { background:var(--g); border-color:var(--g); color:#fff; }
+  .thumbs img { width:72px; height:72px; object-fit:cover; border-radius:8px; margin:6px 6px 0 0; }
+  svg text { font-size:10px; fill:var(--mut); }
+  .hide { display:none; }
+  .small { font-size:12px; color:var(--mut); }
+  .dvi { border:1px solid var(--line); border-radius:10px; padding:8px 10px 10px; margin-top:8px; background:#fbfcfb; }
+  .dvi .hd { display:flex; justify-content:space-between; align-items:center; font-weight:600; font-size:13px; }
+  .dvi .x { border:0; background:none; color:#a12626; font-size:13px; padding:2px 4px; }
+  .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:10px; background:#eef3f8; color:#2d4a66; }
+  .tag.w { background:#fff4e0; color:#8a5a00; } .tag.a { background:#e5f5ec; color:#14653f; } .tag.n { background:#fdeaea; color:#a12626; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🌊 แอปติดตามน้ำท่วม · สนน.</h1>
+  <nav>
+    <button data-p="near" class="on">📍 รอบจุด</button>
+    <button data-p="rec">📝 บันทึก</button>
+    <button data-p="dv">📋 สั่งการ</button>
+    <button data-p="hist">📜 ประวัติ</button>
+    <button data-p="chart">📈 น้ำ</button>
+  </nav>
+</header>
+<main>
+  <div id="flash"></div>
+
+  <!-- รอบจุด -->
+  <section id="p-near">
+    <div class="card">
+      <button class="btn" id="gps">ใช้ตำแหน่งปัจจุบัน</button>
+      <label>หรือวางพิกัด / ลิงก์ Google Maps</label>
+      <div class="row"><input id="where" placeholder="13.7536, 100.6548"><button class="btn sec" style="flex:0 0 80px" id="go">ค้นหา</button></div>
+      <label>รัศมี</label>
+      <div class="chips" id="rad"><span class="chip" data-r="1000">1 กม.</span><span class="chip on" data-r="2000">2 กม.</span><span class="chip" data-r="3000">3 กม.</span></div>
+    </div>
+    <div id="nearOut"></div>
+  </section>
+
+  <!-- บันทึกภาคสนาม -->
+  <section id="p-rec" class="hide">
+    <div class="card">
+      <div class="row"><button class="btn sec" id="recGps">📍 ใช้ตำแหน่งปัจจุบัน</button></div>
+      <div class="s" id="recPos" style="margin-top:6px">ยังไม่มีตำแหน่ง</div>
+      <label>ผู้บันทึก</label><input id="fBy" placeholder="ชื่อ/หน่วย เช่น เอฟ สนน.">
+      <label>สถานที่</label><input id="fPlace" placeholder="เช่น ซ.กรุงเทพกรีฑา 7 หน้าหมู่บ้าน…">
+      <div class="row">
+        <div><label>ความลึกน้ำ (ซม.)</label><input id="fDepth" type="number" inputmode="decimal" placeholder="0"></div>
+        <div><label>สถานะน้ำ</label><select id="fStatus"><option>ท่วมขัง</option><option>เริ่มท่วม</option><option>กำลังลด</option><option>แห้งแล้ว</option><option>ไม่ท่วม</option></select></div>
+      </div>
+      <label>อาคาร/เครื่องสูบที่เช็ค</label>
+      <select id="fAsset"><option value="">— กดค้นรอบจุดก่อน หรือเว้นว่าง —</option></select>
+      <div class="row">
+        <div><label>เครื่องสูบ</label><select id="fPump"><option value="">ไม่ได้เช็ค</option><option>เดินครบทุกเครื่อง</option><option>เดินบางเครื่อง</option><option>ไม่ได้เดิน</option><option>ชำรุด</option><option>ไฟฟ้าดับ/ใช้ไฟสำรอง</option></select></div>
+        <div><label>ระดับน้ำที่อาคาร (ม.รทก.)</label><input id="fLevel" type="number" step="0.01" inputmode="decimal"></div>
+      </div>
+      <label>หมายเหตุ</label><textarea id="fNote" placeholder="สาเหตุ สิ่งที่สั่งการ ต้องการอะไรเพิ่ม…"></textarea>
+      <label>รูป (สูงสุด 6 รูป)</label><input id="fPhoto" type="file" accept="image/*" multiple>
+      <div class="thumbs" id="thumbs"></div>
+      <div style="height:12px"></div>
+      <button class="btn" id="save">บันทึก</button>
+    </div>
+  </section>
+
+  <!-- ข้อสั่งการลงพื้นที่ -->
+  <section id="p-dv" class="hide">
+    <div class="msg info">จดข้อสั่งการหน้างาน → ส่งเป็นร่างให้ผู้อนุมัติกด ✅ ในแชตส่วนตัวกับน้อง 54 → เป็นงานของแต่ละกอง (ไม่โพสต์ในกลุ่ม)</div>
+    <div class="card">
+      <div id="dvMode" class="t" style="color:#00744B;margin-bottom:6px"></div>
+      <div class="row"><button class="btn sec" id="dvGps">📍 ใช้ตำแหน่งปัจจุบัน</button></div>
+      <div class="s" id="dvPos" style="margin-top:6px">ยังไม่มีตำแหน่ง (ไม่บังคับ)</div>
+      <label>เรียน (ใช้ขึ้นต้นข้อความสรุป)</label><input id="dvTo" placeholder="ผอ.สนน.">
+      <label>ผู้สั่งการ</label><input id="dvBy" placeholder="เช่น รป.เจษฎา">
+      <label>ผู้ร่วมลงพื้นที่ (ใส่ในข้อความสรุป)</label><textarea id="dvWith" style="min-height:56px" placeholder="เช่น นายวิศณุ ทรัพย์สมพล รองผู้ว่าฯ กทม. นายชัชชญา ขำจันทร์ ผอ.สนน. และเจ้าหน้าที่ที่เกี่ยวข้อง"></textarea>
+      <label>หัวเรื่อง — ลงพื้นที่งานอะไร (ใช้เป็นหัวรายงานสรุป)</label><input id="dvTopic" list="dvTopics" placeholder="เช่น เตรียมพร้อมงานพระราชพิธี"><datalist id="dvTopics"></datalist>
+      <label>สถานที่</label><input id="dvPlace" placeholder="ถนน/ซอย/จุดสังเกต">
+      <label>ข้อสั่งการ</label>
+      <div id="dvItems"></div>
+      <button class="btn sec" id="dvAdd" style="margin-top:8px">＋ เพิ่มข้อ</button>
+      <label>หมายเหตุ</label><textarea id="dvNote" placeholder="ข้อมูลประกอบ (ไม่บังคับ)"></textarea>
+      <label>รูป (สูงสุด 6 รูป)</label><input id="dvPhoto" type="file" accept="image/*" multiple>
+      <div class="thumbs" id="dvThumbs"></div>
+      <div id="dvKeep"></div>
+      <div style="height:12px"></div>
+      <button class="btn" id="dvSend">บันทึกและส่งให้ผู้อนุมัติ</button>
+      <button class="btn sec hide" id="dvCancel" style="margin-top:8px">ยกเลิกการแก้ไข</button>
+    </div>
+    <h2>ข้อสั่งการล่าสุด <a href="#" class="small" onclick="loadDv();return false">รีเฟรช</a></h2>
+    <div id="dvOut" class="card">กำลังโหลด…</div>
+  </section>
+
+  <!-- ประวัติ -->
+  <section id="p-hist" class="hide">
+    <div class="chips" style="margin-bottom:10px"><span class="chip on" data-h="f">ภาคสนาม</span><span class="chip" data-h="q">ถามน้อง 54</span></div>
+    <div id="histOut" class="card">กำลังโหลด…</div>
+  </section>
+
+  <!-- กราฟระดับน้ำ -->
+  <section id="p-chart" class="hide">
+    <div class="card">
+      <label style="margin-top:0">จุดวัด</label>
+      <input id="gq" list="glist" placeholder="พิมพ์ชื่อคลองหรือรหัส เช่น หัวหมาก / WL.HMK.02">
+      <datalist id="glist"></datalist>
+      <label>ช่วงเวลา</label>
+      <div class="chips" id="days"><span class="chip" data-d="1">1 วัน</span><span class="chip on" data-d="3">3 วัน</span><span class="chip" data-d="7">7 วัน</span><span class="chip" data-d="30">30 วัน</span></div>
+    </div>
+    <div id="chartOut"></div>
+  </section>
+</main>
+
+<script>
+window.onerror = function (msg, src, line) { var f = document.getElementById('flash'); if (f) f.innerHTML = '<div class="msg err">JS: ' + msg + ' (บรรทัด ' + line + ')</div>'; };
+</script>
+<script>
+const qs = s => document.querySelector(s);
+const CLR = { r:'วิกฤต', o:'เตือนภัย', g:'ปกติ', p:'ต่ำกว่าระดับแห้ง', x:'ข้อมูลค้าง/ขัดข้อง', n:'ไม่มีค่า' };
+try { const b = localStorage.getItem('fl_by'); if (b) setTimeout(() => { qs('#fBy').value = b; }, 0); } catch (e) {}
+let radius = 2000, here = null, recPos = null, lastNear = null, photos = [], gauges = [], days = 3;
+
+function flash(t, k) { qs('#flash').innerHTML = t ? `<div class="msg ${k||'info'}">${t}</div>` : ''; if (t) window.scrollTo(0,0); }
+const EXEC = 'https://script.google.com/macros/s/AKfycbw9yv8vPBL99_Vxpdrje-uoLByQkz3ViwOs69SSOgALP_o1mIJIB0rNlKZq97yzl-FJ/exec';
+(function () {
+  let k = '';
+  try { const u = new URL(location.href); k = u.searchParams.get('k') || ''; if (k) { localStorage.setItem('fl_key', k); history.replaceState(null, '', location.pathname); } k = k || localStorage.getItem('fl_key') || ''; } catch (e) {}
+  window.APPKEY = k;
+})();
+function askKey(msg) {
+  const k = prompt((msg ? msg + '\n\n' : '') + 'ใส่รหัสเข้าแอปติดตามน้ำท่วม (ขอจากผู้ดูแล)', '');
+  if (k && k.trim()) { window.APPKEY = k.trim(); try { localStorage.setItem('fl_key', window.APPKEY); } catch (e) {} location.reload(); }
+}
+async function api(fn, ...a) {
+  if (!window.APPKEY) { askKey(); throw new Error('ยังไม่ได้ใส่รหัสเข้าแอป'); }
+  let r;
+  try { r = await fetch(EXEC, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ k: window.APPKEY, fn, args: a }) }); }
+  catch (e) { throw new Error('ต่อเน็ตไม่ได้ ลองใหม่อีกครั้ง'); }
+  const j = await r.json().catch(() => ({ ok: false, error: 'เซิร์ฟเวอร์ตอบผิดรูปแบบ (' + r.status + ')' }));
+  if (!j.ok) {
+    if (/ลิงก์ไม่ถูกต้อง/.test(j.error || '')) { try { localStorage.removeItem('fl_key'); } catch (e) {} setTimeout(() => askKey('รหัสไม่ถูกต้องหรือถูกเปลี่ยนแล้ว'), 50); }
+    throw new Error(j.error || 'ไม่สำเร็จ');
+  }
+  return j.data;
+}
+if (!window.APPKEY) setTimeout(() => askKey(), 300);
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+function m(d) { return d < 1000 ? Math.round(d/10)*10 + ' ม.' : (d/1000).toFixed(1) + ' กม.'; }
+function lv(x) { return x == null ? '–' : (x > 0 ? '+' : '') + Number(x).toFixed(2); }
+function hm(ms) { return ms ? new Date(ms).toLocaleTimeString('th-TH', {hour:'2-digit', minute:'2-digit'}) : '–'; }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+function navUrl(lat, lng) { return `https:\/\/www.google.com/maps/dir/?api=1&destination=${lat},${lng}`; }
+
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => show(b.dataset.p));
+function show(p) {
+  document.querySelectorAll('nav button').forEach(b => b.classList.toggle('on', b.dataset.p === p));
+  ['near','rec','dv','hist','chart'].forEach(x => qs('#p-' + x).classList.toggle('hide', x !== p));
+  flash('');
+  if (p === 'hist') loadHist();
+  if (p === 'dv') { if (!qs('#dvItems').children.length) dvItem(); if (!qs('#dvBy').value) qs('#dvBy').value = qs('#fBy').value; if (!qs('#dvTo').value) { let t0 = ''; try { t0 = localStorage.getItem('fl_to') || ''; } catch (e) {} qs('#dvTo').value = t0 || 'ผอ.สนน.'; } if (!qs('#dvPlace').value) qs('#dvPlace').value = qs('#fPlace').value; dvShowPos(); loadDv(); }
+  if (p === 'chart' && !gauges.length) loadGauges();
+}
+
+function gps() {
+  return new Promise((ok, no) => {
+    if (!navigator.geolocation) return no(new Error('เครื่องนี้ไม่รองรับ GPS'));
+    navigator.geolocation.getCurrentPosition(p => ok({ lat:p.coords.latitude, lng:p.coords.longitude, acc:p.coords.accuracy }),
+      e => no(new Error('ขอตำแหน่งไม่ได้: ' + e.message)), { enableHighAccuracy:true, timeout:15000 });
+  });
+}
+
+function parseWhere(s) {
+  s = decodeURIComponent(s || '');
+  const pats = [/!3d(-?\d+\.\d+)!4d(-?\d+\.\d+)/, /[?&](?:q|query|ll|destination)=(-?\d+\.\d+)\s*,\s*\+?(-?\d+\.\d+)/, /@(-?\d+\.\d+),(-?\d+\.\d+)/, /(1[34]\.\d+)\s*[, ]\s*(10[01]\.\d+)/];
+  for (const p of pats) { const x = s.match(p); if (x) return { lat:+x[1], lng:+x[2] }; }
+  return null;
+}
+
+/* ---------- รอบจุด ---------- */
+qs('#rad').onclick = e => { const r = e.target.dataset.r; if (!r) return; radius = +r; document.querySelectorAll('#rad .chip').forEach(c => c.classList.toggle('on', c === e.target)); if (here) near(here); };
+qs('#gps').onclick = async () => { try { flash('กำลังหาตำแหน่ง…'); here = await gps(); near(here); } catch (e) { flash(e.message, 'err'); } };
+qs('#go').onclick = () => { const p = parseWhere(qs('#where').value); if (!p) return flash('อ่านพิกัดไม่ได้ — ลิงก์ย่อ maps.app.goo.gl ให้เปิดลิงก์ก่อนแล้วคัดลอกลิงก์เต็ม หรือพิมพ์ 13.75, 100.65', 'err'); here = p; near(p); };
+
+async function near(p) {
+  flash('กำลังค้นรอบจุด…');
+  try {
+    const r = await api('getNearby', p.lat, p.lng, radius);
+    lastNear = r; flash('');
+    recPos = { lat:r.lat, lng:r.lng, acc:p.acc };
+    fillAssets(r.assets); showRecPos();
+    const age = r.at ? Math.round((r.now - r.at) / 60000) : null;
+    let h = `<div class="card"><div class="t">📍 ${r.lat.toFixed(5)}, ${r.lng.toFixed(5)}</div>
+      <div class="s">รัศมี ${m(r.radius)} · ระดับน้ำจาก Water Watch ${r.at ? hm(r.at) + (age > 40 ? ' ⚠️ เก่า ' + age + ' นาที' : '') : 'ยังไม่มี'}</div>
+      <div style="margin-top:8px" class="row"><a class="btn sec" style="text-align:center;text-decoration:none" href="https:\/\/maps.google.com/?q=${r.lat},${r.lng}" target="_blank">แผนที่</a>
+      <button class="btn" onclick="show('rec')">บันทึกภาคสนามที่นี่</button></div></div>`;
+    h += `<h2>🌊 จุดวัดระดับน้ำ (${r.gauges.length})</h2><div class="card">`;
+    if (!r.gauges.length) h += `<div class="s">ไม่มีจุดวัดในรัศมี${r.nearest ? ' — ใกล้สุด ' + esc(r.nearest.name) + ' (' + r.nearest.code + ') ห่าง ' + m(r.nearest.dm) : ''}</div>`;
+    r.gauges.forEach(g => { h += `<div class="it"><div class="t"><span class="dot c-${g.c}"></span>${esc(g.name)}</div>
+      <div class="s">${g.code} · ${m(g.dm)} · ใน <b>${lv(g.wi)}</b>${g.wo != null ? ' · นอก ' + lv(g.wo) : ''} · ${CLR[g.c]} · ${hm(g.ts)}</div>
+      <div class="s">เตือน ${lv(g.wa)} / วิกฤต ${lv(g.cr)} / ตลิ่ง ${lv(g.bank)} · <a href="#" onclick="chartOf('${g.code}');return false">กราฟ</a></div></div>`; });
+    h += '</div>';
+    [['สถานีสูบ','🏭 สถานีสูบน้ำ'],['ปตร.','🚪 ประตูระบายน้ำ'],['บ่อสูบ','🔧 บ่อสูบน้ำ']].forEach(([k, t]) => {
+      const xs = r.assets.filter(a => a.k === k);
+      h += `<h2>${t} (${xs.length})</h2><div class="card">` + (xs.length ? '' : '<div class="s">ไม่พบในรัศมี</div>');
+      xs.forEach(a => { h += `<div class="it"><div class="t">${esc(a.n)}</div>
+        <div class="s">${m(a.dm)}${a.q ? ' · ' + a.q + ' ลบ.ม./วิ' : ''}${a.u ? ' · ' + esc(a.u) : ''}</div>
+        ${a.g ? `<div class="s"><span class="dot c-${a.g.c}"></span>${a.g.code}: ใน ${lv(a.g.wi)}${a.g.wo != null ? ' · นอก ' + lv(a.g.wo) : ''}</div>` : ''}
+        <div class="s">${a.tel ? `☎ <a href="tel:${a.tel}">${a.tel}</a> · ` : ''}<a href="${navUrl(a.lat, a.lng)}" target="_blank">นำทาง</a></div></div>`; });
+      h += '</div>';
+    });
+    h += '<div class="small">สถานะเครื่องสูบจริงยังไม่มีในระบบ — เช็คหน้างานแล้วบันทึกในแท็บ 📝</div>';
+    qs('#nearOut').innerHTML = h;
+  } catch (e) { flash(e.message || e, 'err'); }
+}
+
+/* ---------- บันทึก ---------- */
+function showRecPos() { qs('#recPos').textContent = recPos ? `ตำแหน่ง ${recPos.lat.toFixed(5)}, ${recPos.lng.toFixed(5)}${recPos.acc ? ' (±' + Math.round(recPos.acc) + ' ม.)' : ''}` : 'ยังไม่มีตำแหน่ง'; }
+function fillAssets(as) {
+  const s = qs('#fAsset'); s.innerHTML = '<option value="">— ไม่ระบุ —</option>';
+  as.filter(a => a.k !== 'บ่อสูบ' || a.dm < 1000).slice(0, 30).forEach(a => { const o = document.createElement('option'); o.value = a.n; o.textContent = `${a.n} (${m(a.dm)})`; s.appendChild(o); });
+}
+qs('#recGps').onclick = async () => { try { recPos = await gps(); showRecPos(); near(recPos); show('rec'); } catch (e) { flash(e.message, 'err'); } };
+
+qs('#fPhoto').onchange = async e => {
+  const files = [...e.target.files].slice(0, 6); photos = []; qs('#thumbs').innerHTML = '';
+  for (const f of files) {
+    const data = await shrink(f, 1600, 0.8);
+    photos.push({ type:'image/jpeg', data:data.split(',')[1] });
+    qs('#thumbs').insertAdjacentHTML('beforeend', `<img src="${data}">`);
+  }
+};
+function shrink(file, max, q) {
+  return new Promise((ok, no) => {
+    const img = new Image(), url = URL.createObjectURL(file);
+    img.onload = () => { const k = Math.min(1, max / Math.max(img.width, img.height)), c = document.createElement('canvas');
+      c.width = Math.round(img.width * k); c.height = Math.round(img.height * k); c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+      URL.revokeObjectURL(url); ok(c.toDataURL('image/jpeg', q)); };
+    img.onerror = () => no(new Error('อ่านรูปไม่ได้')); img.src = url;
+  });
+}
+
+qs('#save').onclick = async () => {
+  if (!recPos) return flash('กด “ใช้ตำแหน่งปัจจุบัน” ก่อนบันทึก', 'err');
+  const b = qs('#save'); b.disabled = true; b.textContent = 'กำลังบันทึก…';
+  try {
+    const r = await api('saveField', { lat:recPos.lat, lng:recPos.lng, place:qs('#fPlace').value, depth:qs('#fDepth').value, status:qs('#fStatus').value,
+      asset:qs('#fAsset').value, by:qs('#fBy').value, pump:qs('#fPump').value, level:qs('#fLevel').value, note:qs('#fNote').value, photos });
+    try { localStorage.setItem('fl_by', qs('#fBy').value); } catch (e) {}
+    flash(`บันทึกแล้ว (${r.id}${r.photos ? ' · รูป ' + r.photos : ''})`, 'ok');
+    ['#fDepth','#fLevel','#fNote','#fPhoto'].forEach(s => qs(s).value = ''); photos = []; qs('#thumbs').innerHTML = '';
+  } catch (e) { flash('บันทึกไม่สำเร็จ: ' + (e.message || e), 'err'); }
+  b.disabled = false; b.textContent = 'บันทึก';
+};
+
+/* ---------- ข้อสั่งการ ---------- */
+const UNITS = ['สก.','สพน.','สคน.','สจน.','กคจ.','กสน.','กรบ.','กรท.'];
+let dvPhotos = [], dvPos = null, dvEditing = null;
+function dvItem(v) {
+  v = v || {};
+  const box = qs('#dvItems'), d = document.createElement('div'); d.className = 'dvi'; d.dataset.no = v.no || '';
+  d.innerHTML = `<div class="hd"><span>ข้อ <b class="no"></b>${v.no ? ' <span class="small">(งาน #' + esc(v.no) + ')</span>' : ''}</span><button class="x" type="button">ลบ</button></div>
+    <textarea class="tk" placeholder="สั่งให้ทำอะไร เช่น เร่งสูบน้ำ เปิดบานประตูระบายน้ำ ลอกท่อ…" style="min-height:56px;margin-top:6px"></textarea>
+    <div class="row" style="margin-top:6px"><select class="un"><option value="">หน่วยรับผิดชอบ</option>${UNITS.map(u => `<option>${u}</option>`).join('')}<option value="*">อื่น ๆ (พิมพ์เอง)</option></select>
+    <input class="du" type="date" title="กำหนดเสร็จ"></div><input class="uo hide" placeholder="ชื่อหน่วย/สำนักงานเขต" style="margin-top:6px">`;
+  d.querySelector('.tk').value = v.task || '';
+  if (v.unit) { if (UNITS.includes(v.unit)) d.querySelector('.un').value = v.unit; else { d.querySelector('.un').value = '*'; d.querySelector('.uo').value = v.unit; d.querySelector('.uo').classList.remove('hide'); } }
+  d.querySelector('.du').value = dth(v.due);
+  d.querySelector('.x').onclick = () => { if (d.dataset.no && !confirm(`ลบข้อนี้ = ยกเลิกงาน #${d.dataset.no} ในระบบน้อง 54 เมื่อกดบันทึก ตกลงไหม?`)) return; d.remove(); dvNum(); };
+  d.querySelector('.un').onchange = e => d.querySelector('.uo').classList.toggle('hide', e.target.value !== '*');
+  box.appendChild(d); dvNum();
+}
+function dvNum() { [...document.querySelectorAll('#dvItems .dvi')].forEach((d, i) => d.querySelector('.no').textContent = i + 1); }
+function dvShowPos() { const p = dvPos || recPos; qs('#dvPos').textContent = p ? `ตำแหน่ง ${(+p.lat).toFixed(5)}, ${(+p.lng).toFixed(5)}` : 'ยังไม่มีตำแหน่ง (ไม่บังคับ)'; }
+qs('#dvAdd').onclick = () => dvItem();
+qs('#dvGps').onclick = async () => { try { flash('กำลังหาตำแหน่ง…'); dvPos = await gps(); flash(''); dvShowPos(); } catch (e) { flash(e.message, 'err'); } };
+qs('#dvPhoto').onchange = async e => {
+  const files = [...e.target.files].slice(0, 6); dvPhotos = []; qs('#dvThumbs').innerHTML = '';
+  for (const f of files) { const data = await shrink(f, 1600, 0.8); dvPhotos.push({ type:'image/jpeg', data:data.split(',')[1] }); qs('#dvThumbs').insertAdjacentHTML('beforeend', `<img src="${data}">`); }
+};
+function thd(s) { if (!s) return ''; const [y, m2, d] = s.split('-'); return `${+d}/${+m2}/${+y + 543}`; }
+function dth(s) { const m3 = String(s || '').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/); if (!m3) return ''; let y = +m3[3]; if (y > 2400) y -= 543; return `${y}-${String(m3[2]).padStart(2, '0')}-${String(m3[1]).padStart(2, '0')}`; }
+function dvKeepShow() {
+  qs('#dvKeep').innerHTML = dvEditing && dvEditing.keep.length ? '<div class="small">รูปเดิม (กด × เพื่อเอาออก)</div>' + dvEditing.keep.map((u, i) =>
+    `<span class="chip" style="display:inline-block;margin:4px 4px 0 0"><a href="${esc(u)}" target="_blank">รูป ${i + 1}</a> <a href="#" style="color:#a12626" onclick="dvEditing.keep.splice(${i},1);dvKeepShow();return false">×</a></span>`).join('') : '';
+}
+function dvReset() {
+  dvEditing = null; dvPos = null; qs('#dvItems').innerHTML = ''; dvItem(); ['#dvNote','#dvPhoto'].forEach(s => qs(s).value = '');
+  dvPhotos = []; qs('#dvThumbs').innerHTML = ''; dvKeepShow(); dvShowPos();
+  qs('#dvSend').textContent = 'บันทึกและส่งให้ผู้อนุมัติ'; qs('#dvCancel').classList.add('hide'); qs('#dvMode').textContent = '';
+}
+qs('#dvCancel').onclick = () => { dvReset(); flash(''); };
+function dvEdit(i) {
+  const r = dvRows[i]; if (!r) return;
+  const live = r.st && r.st.tasks && r.st.tasks.length ? r.st.tasks.filter(t => t[3] !== 'ยกเลิก').map(t => ({ no: t[0], unit: t[1], task: t[2], due: t[5] || '' })) : r.items;
+  dvEditing = { row: r.row, at: r.at, keep: (r.photos || []).slice(), approved: !!(r.st && r.st.status === 'อนุมัติแล้ว') };
+  qs('#dvBy').value = r.by || ''; qs('#dvWith').value = r.with || ''; qs('#dvTo').value = r.to || 'ผอ.สนน.'; qs('#dvTopic').value = r.topic || ''; qs('#dvPlace').value = r.place || ''; qs('#dvNote').value = r.note || '';
+  dvPos = r.lat && r.lng ? { lat: +r.lat, lng: +r.lng } : null;
+  qs('#dvItems').innerHTML = ''; live.forEach(v => dvItem(v)); if (!live.length) dvItem();
+  dvPhotos = []; qs('#dvPhoto').value = ''; qs('#dvThumbs').innerHTML = ''; dvKeepShow(); dvShowPos();
+  qs('#dvMode').textContent = `✏️ กำลังแก้ไข: ${r.topic || r.place || 'ข้อสั่งการ'} (${r.at})` + (dvEditing.approved ? ' — อนุมัติแล้ว แก้แล้วมีผลกับงานทันที' : '');
+  qs('#dvSend').textContent = 'บันทึกการแก้ไข'; qs('#dvCancel').classList.remove('hide');
+  flash(''); window.scrollTo(0, 0);
+}
+qs('#dvSend').onclick = async () => {
+  const items = [...document.querySelectorAll('#dvItems .dvi')].map(d => {
+    const u = d.querySelector('.un').value;
+    return { task: d.querySelector('.tk').value.trim(), unit: u === '*' ? d.querySelector('.uo').value.trim() : u, due: thd(d.querySelector('.du').value), no: d.dataset.no || '' };
+  }).filter(i => i.task);
+  if (!items.length) return flash('ใส่ข้อสั่งการอย่างน้อย 1 ข้อ', 'err');
+  const miss = items.findIndex(i => !i.unit);
+  if (miss >= 0) return flash(`ข้อ ${miss + 1} ยังไม่ได้เลือกหน่วยรับผิดชอบ`, 'err');
+  if (!qs('#dvTopic').value.trim()) return flash('ใส่หัวเรื่องก่อน ว่าลงพื้นที่งานอะไร (เช่น เตรียมพร้อมงานพระราชพิธี)', 'err');
+  const p = dvPos || (dvEditing ? null : recPos), b = qs('#dvSend'), label = b.textContent; b.disabled = true; b.textContent = 'กำลังบันทึก…';
+  const rec = { by:qs('#dvBy').value, topic:qs('#dvTopic').value, place:qs('#dvPlace').value, lat:p ? p.lat : '', lng:p ? p.lng : '', note:qs('#dvNote').value, items, photos:dvPhotos, with:qs('#dvWith').value, to:qs('#dvTo').value };
+  try {
+    try { localStorage.setItem('fl_by', qs('#dvBy').value); localStorage.setItem('fl_to', qs('#dvTo').value); } catch (e) {}
+    if (dvEditing) {
+      rec.keep = dvEditing.keep;
+      const r = await api('updateDirective', dvEditing.row, dvEditing.at, rec);
+      flash('แก้ไขแล้ว ✅' + (r && r.log && r.log.length ? ' — ' + r.log.join(', ') : '') + (r && r.status === 'อนุมัติแล้ว' ? ' · รายงานสรุปอัปเดตแล้ว' : ''), 'ok');
+    } else {
+      const r = await api('saveDirective', rec);
+      flash(`ส่งแล้ว ✅ ร่าง ${r.id} (${r.tasks} ข้อ) — รอผู้อนุมัติ ${r.approvers} คนกด ✅ ในไลน์น้อง 54`, 'ok');
+    }
+    b.disabled = false; dvReset(); loadDv();
+    return;
+  } catch (e) { flash('ไม่สำเร็จ: ' + (e.message || e), 'err'); loadDv(); }
+  b.disabled = false; b.textContent = label;
+};
+let dvRows = [];
+const TH_M = ['ม.ค.','ก.พ.','มี.ค.','เม.ย.','พ.ค.','มิ.ย.','ก.ค.','ส.ค.','ก.ย.','ต.ค.','พ.ย.','ธ.ค.'], TH_W = ['อาทิตย์','จันทร์','อังคาร','พุธ','พฤหัสบดี','ศุกร์','เสาร์'];
+function dvSumText(r) {
+  const m3 = String(r.at || '').match(/(\d{1,2})\/(\d{1,2})\/(\d{4})/); let d = new Date();
+  if (m3) { let y = +m3[3]; if (y > 2400) y -= 543; d = new Date(y, +m3[2] - 1, +m3[1]); }
+  const rows = r.st && r.st.tasks && r.st.tasks.length ? r.st.tasks.filter(t => t[3] !== 'ยกเลิก').map(t => ({ task: t[2], unit: t[1], due: t[5] || '' })) : (r.items || []);
+  const who = String(r.with || '').trim() || ((r.by || '') + ' และเจ้าหน้าที่ที่เกี่ยวข้อง').trim();
+  const topic = String(r.topic || '').replace(/^ลงพื้นที่\s*/, '');
+  return [`เรียน ${r.to || 'ผอ.สนน.'} เพื่อโปรดทราบและสั่งการต่อไป`,
+    `วัน${TH_W[d.getDay()]}ที่ ${d.getDate()} ${TH_M[d.getMonth()]} ${d.getFullYear() + 543} ${who} ร่วมลงพื้นที่${topic}${r.place ? ' ' + r.place : ''} มีข้อสั่งการครั้งนี้`]
+    .concat(rows.map((t, k) => `${k + 1}. ${t.task}${t.due ? ' ภายใน ' + t.due : ''} (${t.unit})`)).join('\n');
+}
+function dvText(i) {
+  const r = dvRows[i]; if (!r) return;
+  qs('#flash').innerHTML = `<div class="msg info"><div class="t" style="margin-bottom:6px">📝 ข้อความสรุป (แก้ในกล่องได้ก่อนคัดลอก)</div><textarea id="dvSumBox" style="min-height:200px">${esc(dvSumText(r))}</textarea>
+    <div class="row" style="margin-top:8px"><button class="btn sec" onclick="dvCopy(this)">คัดลอก</button><button class="btn" onclick="window.open('https:\/\/line.me/R/share?text=' + encodeURIComponent(qs('#dvSumBox').value), '_blank')">ส่งเข้าไลน์</button></div>
+    <div style="margin-top:6px;text-align:right"><a href="#" class="small" onclick="flash('');return false">ปิด</a></div></div>`;
+  window.scrollTo(0, 0);
+}
+function dvCopy(btn) {
+  const b = qs('#dvSumBox'); b.focus(); b.select(); let ok = false;
+  try { ok = document.execCommand('copy'); } catch (e) {}
+  if (navigator.clipboard) navigator.clipboard.writeText(b.value).then(() => { btn.textContent = 'คัดลอกแล้ว ✓'; }, () => {});
+  if (ok) btn.textContent = 'คัดลอกแล้ว ✓';
+}
+async function dvResend(i) {
+  const r = dvRows[i]; if (!r) return;
+  if (!confirm(`ส่ง "${r.topic || r.place || 'ข้อสั่งการ'}" (${r.at}) ให้ผู้อนุมัติ?`)) return;
+  flash('กำลังส่ง…');
+  try { const x = await api('resendDirective', r.row, r.at); flash(`ส่งแล้ว ✅ ร่าง ${x.id} — รอผู้อนุมัติกด ✅ ในไลน์น้อง 54`, 'ok'); } catch (e) { flash('ส่งไม่สำเร็จ: ' + (e.message || e), 'err'); }
+  loadDv();
+}
+async function dvDel(i) {
+  const r = dvRows[i]; if (!r) return;
+  if (!confirm(`ลบข้อสั่งการ "${r.topic || r.place || 'ไม่มีเรื่อง'}" (${r.at}) ?`)) return;
+  try { await api('deleteDirective', r.row, r.at); flash('ลบแล้ว', 'ok'); loadDv(); } catch (e) { flash('ลบไม่สำเร็จ: ' + (e.message || e), 'err'); }
+}
+async function loadDv() {
+  qs('#dvOut').innerHTML = 'กำลังโหลด…';
+  try {
+    const rows = await api('listDirectives', 20);
+    if (!rows.length) return qs('#dvOut').innerHTML = '<div class="s">ยังไม่มีข้อสั่งการ</div>';
+    dvRows = rows; qs('#dvTopics').innerHTML = [...new Set(rows.map(r => r.topic).filter(Boolean))].map(t => `<option value="${esc(t)}">`).join('');
+    qs('#dvOut').innerHTML = rows.map((r, i) => {
+      const st = r.st ? r.st.status : (r.id ? 'รออนุมัติ' : r.sent);
+      const cls = st === 'อนุมัติแล้ว' ? 'a' : st === 'ไม่อนุมัติ' || /ไม่สำเร็จ/.test(st) ? 'n' : 'w';
+      const tasks = r.st && r.st.tasks.length ? r.st.tasks.map(t => `<div class="s">#${t[0]} ${esc(t[1])} : ${esc(t[2])} — <b>${esc(t[3])}</b>${t[4] ? ' (' + esc(t[4]) + ')' : ''}</div>`).join('')
+        : r.items.map((t, i) => `<div class="s">${i + 1}. ${esc(t.unit)} : ${esc(t.task)}${t.due ? ' (ภายใน ' + esc(t.due) + ')' : ''}</div>`).join('');
+      return `<div class="it"><div class="t">${esc(r.topic || r.place || 'ข้อสั่งการ')} <span class="tag ${cls}">${esc(/^ส่งไม่สำเร็จ/.test(st) ? 'ส่งไม่สำเร็จ' : st === 'บันทึกในแอป' ? 'ยังไม่ส่งน้อง 54' : st)}</span></div>
+        <div class="s">${esc(r.at)} · ${esc(r.by || '-')} · ${esc(r.id || '')}${r.st && r.st.by ? ' · อนุมัติโดย ' + esc(r.st.by) : ''}</div>${tasks}
+        <div class="s">${r.lat ? `<a href="https:\/\/maps.google.com/?q=${esc(r.lat)},${esc(r.lng)}" target="_blank">แผนที่</a>` : ''}${r.photos.map((u, i) => ` <a href="${esc(u)}" target="_blank">รูป ${i + 1}</a>`).join('')} · <a href="#" style="color:#a12626" onclick="dvDel(${i});return false">ลบ</a> · <a href="#" onclick="dvEdit(${i});return false">✏️ แก้ไข</a> · <a href="#" onclick="dvText(${i});return false"><b>📝 ข้อความสรุป</b></a>${r.st && r.st.pdf ? ` · <a href="${esc(r.st.pdf)}" target="_blank"><b>📄 สรุป PDF หัวเรื่องนี้</b></a>` : ''}${r.id ? '' : ` · <a href="#" onclick="dvResend(${i});return false"><b>ส่งเข้าน้อง 54</b></a>`}</div></div>`;
+    }).join('');
+  } catch (e) { qs('#dvOut').innerHTML = `<div class="msg err">${esc(e.message || e)}</div>`; }
+}
+
+/* ---------- ประวัติ ---------- */
+let histKind = 'f';
+document.querySelectorAll('[data-h]').forEach(c => c.onclick = () => { histKind = c.dataset.h; document.querySelectorAll('[data-h]').forEach(x => x.classList.toggle('on', x === c)); loadHist(); });
+async function loadHist() {
+  qs('#histOut').innerHTML = 'กำลังโหลด…';
+  try {
+    const rows = await api(histKind === 'f' ? 'listField' : 'listQueries', 40);
+    if (!rows.length) return qs('#histOut').innerHTML = '<div class="s">ยังไม่มีบันทึก</div>';
+    qs('#histOut').innerHTML = rows.map(r => histKind === 'f'
+      ? `<div class="it"><div class="t">${esc(r[4] || (r[2] + ', ' + r[3]))}</div>
+         <div class="s">${esc(r[0])} · ${r[5] !== '' ? 'ลึก ' + esc(r[5]) + ' ซม. · ' : ''}${esc(r[6])}</div>
+         ${r[7] || r[8] ? `<div class="s">${esc(r[7])} ${r[8] ? '· เครื่องสูบ: ' + esc(r[8]) : ''} ${r[9] !== '' ? '· ระดับ ' + esc(r[9]) : ''}</div>` : ''}
+         ${r[10] ? `<div class="s">📝 ${esc(r[10])}</div>` : ''}
+         <div class="s"><a href="${esc(r[12])}" target="_blank">แผนที่</a>${r[11] ? ' · ' + String(r[11]).split('\n').map((u, i) => `<a href="${esc(u)}" target="_blank">รูป ${i + 1}</a>`).join(' ') : ''}</div></div>`
+      : `<div class="it"><div class="t">${esc(r[5] || (r[3] + ', ' + r[4]))}</div>
+         <div class="s">${esc(r[0])} · ${esc(r[1])} (${esc(r[2])}) · รัศมี ${esc(r[6])} ม.</div>
+         <div class="s">จุดวัด ${esc(r[7])} จุด${+r[8] ? ' · ⚠️ ส้ม/แดง ' + esc(r[8]) : ''} · สถานีสูบ ${esc(r[10])} · ปตร. ${esc(r[11])} · บ่อสูบ ${esc(r[12])}</div>
+         ${r[9] ? `<div class="s">${esc(r[9])}</div>` : ''}
+         <div class="s"><a href="#" onclick="here={lat:${+r[3]},lng:${+r[4]}};show('near');near(here);return false">ดูรอบจุดตอนนี้</a></div></div>`).join('');
+  } catch (e) { qs('#histOut').innerHTML = `<div class="msg err">${esc(e.message || e)}</div>`; }
+}
+
+/* ---------- กราฟ ---------- */
+async function loadGauges() {
+  try { gauges = await api('gaugeList'); qs('#glist').innerHTML = gauges.map(g => `<option value="${g[0]} ${esc(g[1])}">`).join(''); }
+  catch (e) { flash(e.message || e, 'err'); }
+}
+qs('#days').onclick = e => { const d = e.target.dataset.d; if (!d) return; days = +d; document.querySelectorAll('#days .chip').forEach(c => c.classList.toggle('on', c === e.target)); drawSel(); };
+qs('#gq').onchange = drawSel;
+function drawSel() { const code = (qs('#gq').value.match(/WL\.[A-Z0-9.]+/) || [])[0]; if (code) chart(code); }
+async function chartOf(code) { show('chart'); if (!gauges.length) await loadGauges(); const g = gauges.find(x => x[0] === code); qs('#gq').value = code + ' ' + (g ? g[1] : ''); chart(code); }
+async function chart(code) {
+  qs('#chartOut').innerHTML = '<div class="card">กำลังโหลด…</div>';
+  try {
+    const pts = await api('gaugeHistory', code, days), g = gauges.find(x => x[0] === code) || [code, '', null, null, null];
+    if (!pts.length) return qs('#chartOut').innerHTML = '<div class="card s">ยังไม่มีประวัติของจุดนี้ (เริ่มเก็บ 7 ธ.ค. 2569 14:00)</div>';
+    const W = 340, H = 200, L = 34, B = 22, vals = pts.flatMap(p => [p[1]]).filter(v => v != null).concat([g[2], g[3]].filter(v => v != null));
+    let lo = Math.min(...vals), hi = Math.max(...vals); if (hi - lo < 0.2) { hi += 0.1; lo -= 0.1; }
+    const t0 = pts[0][0], t1 = pts[pts.length - 1][0] || t0 + 1;
+    const X = t => L + (W - L - 6) * (t - t0) / Math.max(1, t1 - t0), Y = v => 8 + (H - B - 8) * (hi - v) / (hi - lo);
+    const path = pts.filter(p => p[1] != null).map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join(' ');
+    const ref = (v, col, t) => v == null ? '' : `<line x1="${L}" x2="${W - 6}" y1="${Y(v)}" y2="${Y(v)}" stroke="${col}" stroke-dasharray="4 3"/><text x="${W - 8}" y="${Y(v) - 3}" text-anchor="end" style="fill:${col}">${t} ${lv(v)}</text>`;
+    const ticks = [lo, (lo + hi) / 2, hi].map(v => `<text x="${L - 4}" y="${Y(v) + 3}" text-anchor="end">${v.toFixed(2)}</text>`).join('');
+    const last = pts[pts.length - 1];
+    qs('#chartOut').innerHTML = `<div class="card"><div class="t">${esc(g[1])}</div><div class="s">${code} · ล่าสุด ใน ${lv(last[1])} (${new Date(last[0]).toLocaleString('th-TH', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}) · ${pts.length} ค่า</div>
+      <svg viewBox="0 0 ${W} ${H}" width="100%">${ticks}${ref(g[2], '#f08c1a', 'เตือน')}${ref(g[3], '#d63b3b', 'วิกฤต')}
+      <path d="${path}" fill="none" stroke="#00744B" stroke-width="2"/>
+      <text x="${L}" y="${H - 6}">${new Date(t0).toLocaleString('th-TH', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}</text>
+      <text x="${W - 6}" y="${H - 6}" text-anchor="end">${new Date(t1).toLocaleString('th-TH', {day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'})}</text></svg>
+      <div class="small">ม.รทก. · เก็บค่าทุก ~15 นาที ย้อนหลัง 30 วัน</div></div>`;
+  } catch (e) { qs('#chartOut').innerHTML = `<div class="msg err">${esc(e.message || e)}</div>`; }
+}
+</script>
+</body>
+</html>
